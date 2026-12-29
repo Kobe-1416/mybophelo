@@ -1,0 +1,26 @@
+# General
+.DS_Store
+Thumbs.db
+
+# IDE - Android Studio / IntelliJ
+.idea/
+*.iml
+.gradle/
+local.properties
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+
+# Build outputs
+build/
+target/
+*.class
+*.jar
+*.war
+
+# Sensitive files
+*.keystore
+*.jks
+application.properties   # If it contains passwords, consider using environment variables instead
